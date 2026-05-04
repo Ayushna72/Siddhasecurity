@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Siddha Security and Facility Services</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #0a0a0a;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px;
+            color: white;
+            background-size: cover;
+            background-position: center;
+            background-color: rgba(0,0,0,0.6);
+            background-blend-mode: darken;
+            transition: background-image 1s ease-in-out;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 22px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: gold;
+            color: black;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            width: 180px;
+        }
+
+        /* Sections */
+        .about, .services, .contact {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .services {
+            background: #f5f5f5;
+        }
+
+        .service-box {
+            display: inline-block;
+            width: 200px;
+            margin: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Contact */
+        .contact {
+            background: #111;
+            color: white;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 30px;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .navbar a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            .service-box {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div><b>Siddha Security</b></div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+    <h1>Your Safety, Our Priority</h1>
+    <p>Trusted Security & Facility Services in Pokhara, Nepal</p>
+    <button class="btn">Contact Us</button>
+</div>
+
+
+<!-- ABOUT -->
+<div id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        Siddha Security and Facility Services is a trusted security company based in Pokhara, Nepal.
+        We are committed to providing reliable, disciplined, and professional security solutions
+        for residential, commercial, and industrial clients.
+    </p>
+
+    <p>
+        Under the leadership of Managing Director <b>Uttam Raj Pant</b>, our company focuses on
+        building safety, trust, and long-term protection for our clients. Our team is trained to
+        handle various security situations with responsibility and professionalism.
+    </p>
+
+    <p>
+        We believe in delivering quality service, punctuality, and strong discipline to ensure
+        complete safety and peace of mind for our clients.
+    </p>
+</div>
+    
+
+
+
+<!-- SERVICES -->
+<div id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">Security Guards (Armed & Unarmed)</div>
+    <div class="service-box">Event & Crowd Management Security</div>
+    <div class="service-box">Facility Management Services</div>
+    <div class="service-box">Residential Security Services</div>
+    <div class="service-box">Corporate Security Solutions</div>
+    <div class="service-box">Bank & VIP Protection</div>
+    <div class="service-box">24/7 Emergency Response Team</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><b>Managing Director:</b> Uttam Raj Pant</p>
+    <p><b>Phone:</b> 9856020758</p>
+    <p><b>Email:</b> uttampant99@gmail.com</p>
+    <p><b>Address:</b> Chauthe-14, Pokhara, Nepal</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Siddha Security and Facility Services</p>
+</footer>
+
+<!-- HERO SLIDER -->
+<script>
+    const images = [
+        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+        "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+        "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0"
+    ];
+
+    let i = 0;
+    const hero = document.getElementById("hero");
+
+    function changeImage() {
+        hero.style.backgroundImage = `url('${images[i]}')`;
+        i = (i + 1) % images.length;
+    }
+
+    changeImage();
+    setInterval(changeImage, 4000);
+</script>
+
+</body>
+</html>
